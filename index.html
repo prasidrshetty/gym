@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#12130f" />
+    <meta name="description" content="Train with purpose at Arnold Classic Gym. Explore memberships and book your visit with trainer Babu." />
+    <title>Arnold Classic Gym — Train With Purpose</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;0,900;1,700;1,800;1,900&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="config.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="wheel.js" defer></script>
+    <script src="reveal.js" defer></script>
+    <script src="transformations.js" defer></script>
+    <script src="hours.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Arnold Classic Gym home">
+        <span class="brand-mark" aria-hidden="true">AC<span>.</span></span>
+        <span class="brand-name">ARNOLD<br />CLASSIC GYM</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#about">The gym</a>
+        <a href="#training-wheel">Training</a>
+        <a href="#memberships">Memberships</a>
+        <a href="#trainer">Your trainer</a>
+        <a href="#location">Location</a>
+        <a class="nav-cta" href="#book">Book a visit <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-shade"></div>
+        <div class="hero-content wrap">
+          <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> ARNOLD CLASSIC GYM</p>
+          <h1 id="hero-title">STRONGER<br />STARTS <em>HERE.</em></h1>
+          <p class="hero-copy">Real effort. Better every day. Find your place to train and take the first step toward your goals.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#book">Book your visit <span aria-hidden="true">↗</span></a>
+            <a class="text-link light-link" href="#training-wheel">Explore training <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-bottom wrap">
+          <span>TRAIN WITH PURPOSE</span>
+          <a href="#about">DISCOVER THE GYM <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="intro section-pad" id="about" aria-labelledby="intro-title">
+        <div class="wrap intro-grid">
+          <div class="intro-photo"><img src="assets/gym-interior.webp" alt="Illustrative photo of a strength training gym interior" loading="lazy" /><span>THE SPACE TO PUT IN THE WORK</span></div>
+          <div class="intro-copy">
+            <div class="section-kicker"><span class="kicker-square"></span> 01 / THE GYM</div>
+            <h2 class="display-heading" id="intro-title">A PLACE TO<br /><span>PUT IN THE WORK.</span></h2>
+            <p>Whatever your starting point, progress begins with showing up. Arnold Classic Gym gives you a place to focus on your training and keep moving forward.</p>
+            <div class="intro-links">
+              <a class="text-link dark-link" href="#book">Come see the gym <span aria-hidden="true">↗</span></a>
+              <a class="text-link dark-link" id="photos-link" href="#location" target="_blank" rel="noopener noreferrer">View real gym photos <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="training-wheel section-pad" id="training-wheel" aria-labelledby="wheel-title">
+        <div class="wrap wheel-layout">
+          <div class="wheel-intro">
+            <div class="section-kicker"><span class="kicker-square"></span> 02 / EXPLORE TRAINING</div>
+            <p class="wheel-instruction">Spin the wheel or choose a focus</p>
+            <h2 id="wheel-title">8 PILLARS<br /><em>OF TRAINING.</em></h2>
+            <p class="wheel-intro-copy">Explore the different ways to move forward. Tell Babu what interests you when you book a visit.</p>
+            <div class="wheel-progress" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <p class="wheel-progress-count"><span id="wheel-progress-current">01</span> / 08</p>
+          </div>
+
+          <div class="wheel-stage" id="wheel-stage" tabindex="0" role="group" aria-label="Training focus wheel. Drag, scroll, or use arrow keys to explore eight options.">
+            <div class="wheel-ring" id="wheel-ring" aria-hidden="true"><span class="wheel-ticks"></span></div>
+            <span class="wheel-pointer" aria-hidden="true"></span>
+            <div class="wheel-photo"><img id="wheel-image" src="assets/services/personal-training.webp" alt="Illustrative personal training scene" /></div>
+            <div class="wheel-labels" id="wheel-labels" aria-label="Training options"></div>
+          </div>
+
+          <div class="wheel-mobile-options" id="wheel-mobile-options" aria-label="Choose a training focus"></div>
+
+          <div class="wheel-detail" aria-live="polite">
+            <p class="wheel-count" id="wheel-count">01 / 08</p>
+            <h3 id="wheel-service-title">PERSONAL TRAINING</h3>
+            <p id="wheel-service-description">Talk with Babu about training that fits your goals and your starting point.</p>
+            <div class="wheel-tags" id="wheel-tags"></div>
+            <div class="wheel-controls">
+              <button id="wheel-prev" class="wheel-arrow" type="button" aria-label="Previous training focus">←</button>
+              <button id="wheel-next" class="wheel-arrow" type="button" aria-label="Next training focus">→</button>
+              <button id="wheel-enquire" class="wheel-enquire" type="button">Ask Babu about this <span aria-hidden="true">↗</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="memberships section-pad" id="memberships" aria-labelledby="memberships-title">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="section-kicker"><span class="kicker-square"></span> 03 / MEMBERSHIPS</div>
+              <h2 class="display-heading" id="memberships-title">A PLAN FOR<br /><span>YOUR PACE.</span></h2>
+            </div>
+            <p>Start for a month or commit for longer. Choose a membership and ask Babu about the current rate.</p>
+          </div>
+          <div class="plans">
+            <article class="plan-card">
+              <div class="plan-top"><span>01 / FLEXIBLE START</span><span class="plan-icon" aria-hidden="true">↗</span></div>
+              <h3>MONTHLY</h3>
+              <p class="plan-duration">1 month of training</p>
+              <div class="plan-divider"></div>
+              <div class="plan-bottom"><span class="plan-price" data-price="monthly">Ask for price</span><button type="button" class="plan-button" data-plan="Monthly">Choose plan <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="plan-card featured">
+              <div class="plan-top"><span>02 / BUILD A ROUTINE</span><span class="plan-icon" aria-hidden="true">↗</span></div>
+              <h3>QUARTERLY</h3>
+              <p class="plan-duration">3 months of training</p>
+              <div class="plan-divider"></div>
+              <div class="plan-bottom"><span class="plan-price" data-price="quarterly">Ask for price</span><button type="button" class="plan-button" data-plan="Quarterly">Choose plan <span aria-hidden="true">↗</span></button></div>
+            </article>
+            <article class="plan-card">
+              <div class="plan-top"><span>03 / STAY CONSISTENT</span><span class="plan-icon" aria-hidden="true">↗</span></div>
+              <h3>YEARLY</h3>
+              <p class="plan-duration">12 months of training</p>
+              <div class="plan-divider"></div>
+              <div class="plan-bottom"><span class="plan-price" data-price="yearly">Ask for price</span><button type="button" class="plan-button" data-plan="Yearly">Choose plan <span aria-hidden="true">↗</span></button></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="transformations section-pad" id="transformations" aria-labelledby="transformations-title">
+        <div class="wrap">
+          <div class="transformation-head">
+            <div class="section-kicker"><span class="kicker-square"></span> 04 / TRANSFORMATION</div>
+            <h2 class="display-heading" id="transformations-title">EVERY START<br /><span>IS DIFFERENT.</span></h2>
+            <p>Two illustrative journeys with different starting points. Bring your own goal to the gym and talk with Babu about how to begin.</p>
+          </div>
+          <div class="transformation-grid">
+            <article class="transformation-card">
+              <div class="transformation-media">
+                <video class="transformation-video" muted loop playsinline preload="metadata" poster="assets/transformations/lean-start.webp" aria-label="Illustrative animation from a lean build to a muscular build">
+                  <source src="assets/transformations/lean-to-strong.mp4" type="video/mp4" />
+                </video>
+                <span class="transformation-media-tag">ILLUSTRATIVE ANIMATION</span>
+                <button class="transformation-toggle" type="button" aria-label="Play lean to strong animation">▶</button>
+              </div>
+              <div class="transformation-copy"><span>01 / BUILD MUSCLE</span><h3>LEAN TO MUSCULAR.</h3><p>An illustrative journey from a lean starting point to a stronger build.</p></div>
+            </article>
+            <article class="transformation-card">
+              <div class="transformation-media">
+                <video class="transformation-video" muted loop playsinline preload="metadata" poster="assets/transformations/weight-start.webp" aria-label="Illustrative animation from a higher body weight to a muscular build">
+                  <source src="assets/transformations/weight-to-strong.mp4" type="video/mp4" />
+                </video>
+                <span class="transformation-media-tag">ILLUSTRATIVE ANIMATION</span>
+                <button class="transformation-toggle" type="button" aria-label="Play weight to strong animation">▶</button>
+              </div>
+              <div class="transformation-copy"><span>02 / WEIGHT MANAGEMENT</span><h3>WEIGHT LOSS TO MUSCLE.</h3><p>An illustrative journey from a higher body weight to a muscular build.</p></div>
+            </article>
+          </div>
+          <p class="transformation-note">These animations use fictional models. They are not real member results or a promise of a particular outcome.</p>
+        </div>
+      </section>
+
+      <section class="trainer section-pad" id="trainer" aria-labelledby="trainer-title">
+        <div class="wrap trainer-grid">
+          <div class="trainer-art"><img src="assets/training-detail.webp" alt="Illustrative close-up of weight plates being loaded for a training session" loading="lazy" /><span class="trainer-art-label">THE WORK IS IN THE DETAILS</span></div>
+          <div class="trainer-content">
+            <div class="section-kicker"><span class="kicker-square"></span> 05 / YOUR TRAINER</div>
+            <p class="trainer-small">Meet the trainer</p>
+            <h2 class="trainer-name" id="trainer-title">BABU<span>.</span></h2>
+            <p class="trainer-copy">Have a goal in mind or just getting started? Talk to Babu about your training and the membership that fits you.</p>
+            <a class="button button-outline" href="#book">Book a visit with Babu <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="booking section-pad" id="book" aria-labelledby="booking-title">
+        <div class="wrap booking-grid">
+          <div class="booking-intro">
+            <div class="section-kicker"><span class="kicker-square"></span> 06 / TAKE THE FIRST STEP</div>
+            <h2 class="display-heading" id="booking-title">LET'S GET<br /><span>TO WORK.</span></h2>
+            <p>Tell Babu who you are and which plan interests you. WhatsApp will open with your message ready to send.</p>
+            <div class="booking-note"><span class="note-icon" aria-hidden="true">✳</span><span>Have questions? Mention them when you send your message.</span></div>
+          </div>
+          <form id="booking-form" class="booking-form" novalidate>
+            <div class="form-heading"><span>BOOK A VISIT</span><span>01 — 03</span></div>
+            <label for="full-name">Your name <span>*</span></label>
+            <input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Enter your full name" required minlength="2" maxlength="80" />
+            <label for="phone">Phone number <span>*</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="Enter your phone number" required />
+            <label for="plan">Interested in</label>
+            <select id="plan" name="plan">
+              <option value="Not sure yet">Help me choose a plan</option>
+              <option value="Monthly">Monthly membership</option>
+              <option value="Quarterly">Quarterly membership</option>
+              <option value="Yearly">Yearly membership</option>
+            </select>
+            <label for="service">Training interest</label>
+            <select id="service" name="service"><option value="Not sure yet">Help me choose</option></select>
+            <button class="button button-dark submit-button" type="submit">Continue to WhatsApp <span aria-hidden="true">↗</span></button>
+            <p class="form-help">WhatsApp opens with your message ready. Press Send there to complete your enquiry.</p>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="location" id="location" aria-labelledby="location-title">
+        <div class="wrap location-content">
+          <div class="location-main">
+            <div class="section-kicker"><span class="kicker-square"></span> FIND US</div>
+            <h2 id="location-title">YOUR NEXT SESSION<br />IS ONE CLICK AWAY.</h2>
+            <p>66, 3rd Floor, S End Road, Basavanagudi, Bengaluru, Karnataka 560004</p>
+            <a class="button button-lime" id="map-link" href="#location" target="_blank" rel="noopener noreferrer">Open gym location <span aria-hidden="true">↗</span></a>
+          </div>
+          <section class="hours-card" aria-labelledby="hours-title">
+            <p class="hours-eyebrow">PLAN YOUR VISIT</p>
+            <h3 id="hours-title">OPENING HOURS</h3>
+            <div class="hours-live" id="hours-live" hidden>
+              <div class="hours-live-top"><span class="hours-status-dot" aria-hidden="true"></span><span id="hours-status" role="status" aria-live="polite"></span></div>
+              <time class="hours-clock" id="hours-clock"></time>
+              <div class="hours-timer"><span id="hours-timer-label"></span><strong id="hours-timer"></strong></div>
+              <p class="hours-next" id="hours-next"></p>
+            </div>
+            <dl class="hours-list">
+              <div data-hours="weekday"><dt>Monday – Saturday</dt><dd><time datetime="06:00">6:00 AM</time> – <time datetime="22:00">10:00 PM</time></dd></div>
+              <div data-hours="sunday"><dt>Sunday</dt><dd><time datetime="07:30">7:30 AM</time> – <time datetime="10:45">10:45 AM</time></dd></div>
+            </dl>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-main"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">AC<span>.</span></span><span class="brand-name">ARNOLD<br />CLASSIC GYM</span></a><p>Show up. Get stronger. Keep going.</p><a href="#top" class="back-top">BACK TO TOP ↑</a></div>
+      <div class="wrap footer-bottom"><span>© <span id="year"></span> ARNOLD CLASSIC GYM</span><span>PHOTOGRAPHY IS ILLUSTRATIVE</span></div>
+    </footer>
+  </body>
+</html>
